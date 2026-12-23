@@ -1,8 +1,6 @@
 # Duino-Coin-Android-AVR-Miner
 📱⛏️ Bring your old Android phones back to life! An open-source Android APK port of the Duino-Coin PC AVR Miner. Turn forgotten smartphones into energy-efficient DUCO mining devices!
 
-<img width="1080" height="1920" alt="Screenshot_20261223-233456_DUCO AVR Bridge" src="https://github.com/user-attachments/assets/3294ce53-ab0e-423d-ab35-1594de5c3b77" />
-
 <div align="center">
 
 [![Duino-Coin](https://raw.githubusercontent.com/duino-coin/duino-coin/master/Resources/ducobanner.png)](https://duinocoin.com)
@@ -18,6 +16,8 @@
 [Duino-Coin website](https://duinocoin.com) • [Official Duino-Coin repository](https://github.com/duino-coin/duino-coin)
 
 </div>
+
+<img width="1080" height="1920" alt="Screenshot_20261223-233456_DUCO AVR Bridge" src="https://github.com/user-attachments/assets/3294ce53-ab0e-423d-ab35-1594de5c3b77" />
 
 ---
 
